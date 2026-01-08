@@ -952,7 +952,7 @@ with col_footer1:
     
     st.markdown(f"""
     <div style="color: #128C7E; font-size: 14px; font-weight: 700;">
-        📊 NIFTY Option Chain Pro v{APP_VERSION} • 
+        📊 vinay kumar 7004632436 • 
         <span style="color: {market_status_color}; font-weight: 900;">{market_status_text}</span> • 
         🕐 Auto: Mon-Fri 9:15-15:30 IST
     </div>
@@ -971,3 +971,4 @@ with col_footer3:
         ⏰ {current_time_ist} IST
     </div>
     """, unsafe_allow_html=True)
+
